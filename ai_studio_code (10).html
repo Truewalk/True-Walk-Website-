@@ -1,0 +1,2722 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRUE WALK TRAVEL PARTNER | Curated Journeys, India &amp; Beyond</title>
+
+  <!-- Editorial Typography: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===================================================================== */
+    /* 1. DESIGN TOKENS & BASE TYPOGRAPHY                                    */
+    /* ===================================================================== */
+    :root {
+      --forest: #12231C;
+      --forest-deep: #0B1611;
+      --cream: #F6F3EC;
+      --cream-soft: #EFECE4;
+      --terracotta: #D96B43;
+      --ink-dark: #14221C;
+      --ink-muted: #55625B;
+      --ink-light: #F5F2EB;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--ink-dark);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: clip;
+      line-height: 1.55;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* ===================================================================== */
+    /* 2. STICKY TOP HEADER & NAVIGATION DRAWER                              */
+    /* ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(18, 35, 28, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(246, 243, 236, 0.12);
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink-light);
+      text-decoration: none;
+    }
+
+    .brand-logo-img {
+      height: 38px;
+      width: auto;
+      max-width: 96px;
+      object-fit: contain;
+      border-radius: 6px;
+      border: 1px solid rgba(246, 243, 236, 0.18);
+      background-color: #112B1E;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .brand-circle-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid rgba(246, 243, 236, 0.25);
+      background: rgba(246, 243, 236, 0.06);
+      color: var(--ink-light);
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .brand-circle-btn:hover {
+      background: rgba(246, 243, 236, 0.14);
+    }
+
+    .brand-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(246, 243, 236, 0.72);
+      margin-top: 2px;
+    }
+
+    .nav-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 17, 13, 0.62);
+      backdrop-filter: blur(4px);
+      z-index: 80;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .nav-drawer-backdrop.open {
+      display: flex;
+    }
+
+    .nav-drawer-panel {
+      width: min(340px, 88vw);
+      height: 100%;
+      background: var(--forest);
+      color: var(--ink-light);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 1px solid rgba(246, 243, 236, 0.14);
+    }
+
+    .nav-drawer-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 4px;
+      color: var(--ink-light);
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      border-bottom: 1px solid rgba(246, 243, 236, 0.12);
+    }
+
+    .nav-drawer-link:hover {
+      color: #E88A66;
+    }
+
+    /* ===================================================================== */
+    /* 3. HERO SECTION & CONTINUOUS HORIZONTAL MARQUEE STRIP                */
+    /* ===================================================================== */
+    .hero-section {
+      position: relative;
+      min-height: 84vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 44px 20px 72px;
+      color: #FFFFFF;
+      background:
+        linear-gradient(180deg, rgba(12, 24, 19, 0.54) 0%, rgba(12, 24, 19, 0.34) 52%, rgba(12, 24, 19, 0.92) 100%),
+        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85') center/cover no-repeat;
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(20, 34, 28, 0.58);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.94);
+      margin-bottom: 20px;
+      width: fit-content;
+    }
+
+    .hero-pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--terracotta);
+    }
+
+    .hero-h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.1rem, 11vw, 5.2rem);
+      font-weight: 500;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero-h1 em {
+      font-style: italic;
+      color: #E88A66;
+    }
+
+    .hero-lead {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 440px;
+      margin-bottom: 28px;
+    }
+
+    .btn-cream {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      width: 100%;
+      max-width: 340px;
+      padding: 15px 20px;
+      border-radius: 10px;
+      background: var(--cream);
+      color: var(--ink-dark);
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      transition: transform 0.2s ease;
+    }
+
+    .btn-cream:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-glass-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      max-width: 340px;
+      padding: 14px 20px;
+      border-radius: 10px;
+      background: rgba(34, 52, 42, 0.74);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      font-weight: 500;
+      font-size: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      cursor: pointer;
+      margin-top: 12px;
+      transition: background 0.2s ease;
+    }
+
+    .btn-glass-dark:hover {
+      background: rgba(34, 52, 42, 0.92);
+    }
+
+    .hero-bottom-bar {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      max-width: 210px;
+    }
+
+    .hero-progress-track {
+      height: 2px;
+      flex: 1;
+      background: rgba(255, 255, 255, 0.24);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .hero-progress-fill {
+      width: 28%;
+      height: 100%;
+      background: var(--terracotta);
+      transition: width 0.2s ease;
+    }
+
+    /* Continuous Horizontal Marquee Strip Immediately Under Hero */
+    .destination-marquee {
+      background: var(--forest);
+      color: var(--ink-light);
+      border-top: 1px solid rgba(245, 242, 235, 0.12);
+      border-bottom: 1px solid rgba(245, 242, 235, 0.12);
+      overflow: hidden;
+      padding: 13px 0;
+      user-select: none;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeSlide 22s linear infinite;
+      will-change: transform;
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding-right: 24px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .marquee-star {
+      color: var(--terracotta);
+      font-size: 13px;
+    }
+
+    @keyframes marqueeSlide {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    /* ===================================================================== */
+    /* 4. FULL-BLEED AERIAL FLIGHT STAGE, SMOKE REVEAL, 3D GLOBE & STATS     */
+    /* ===================================================================== */
+    .flight-globe-stage {
+      position: relative;
+      background: var(--cream);
+      padding: 0 0 44px;
+      text-align: center;
+    }
+
+    /* Full-bleed edge-to-edge aerial mountain zone (NO boxed card frame) */
+    .aerial-flight-zone {
+      position: relative;
+      width: 100%;
+      overflow-x: clip;
+    }
+
+    /* Scroll runway controlling smooth pinned flight & smoke-cloud reveal */
+    .aerial-scroll-track {
+      position: relative;
+      width: 100%;
+      height: 170vh;
+      height: 170svh;
+      min-height: 960px;
+    }
+
+    .aerial-sticky-stage {
+      position: sticky;
+      top: 62px;
+      width: 100%;
+      height: calc(100vh - 62px);
+      height: calc(100svh - 62px);
+      min-height: 540px;
+      max-height: 860px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 28px 20px 56px;
+      background-color: #364952;
+    }
+
+    /* Full-bleed top-down drone aerial mountain image */
+    .aerial-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      filter: contrast(1.08) brightness(0.88) saturate(0.95);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Atmospheric high-altitude mist & subtle bottom seamless transition to --cream */
+    .aerial-mist-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(14, 28, 22, 0.36) 0%, rgba(16, 30, 26, 0.08) 26%, rgba(246, 243, 236, 0.14) 76%, var(--cream) 100%),
+        radial-gradient(ellipse 60% 30% at 16% 24%, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0) 75%),
+        radial-gradient(ellipse 65% 32% at 86% 36%, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 78%);
+    }
+
+    /* Realistic larger airplane moving strictly straight along vertical flight path */
+    .scroll-plane-wrap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 68px;
+      margin: 0 auto;
+      z-index: 3;
+      width: clamp(224px, 34vw, 276px);
+      height: clamp(224px, 34vw, 276px);
+      will-change: transform;
+      filter: drop-shadow(12px 28px 18px rgba(6, 14, 12, 0.45));
+      pointer-events: none;
+    }
+
+    .plane-svg {
+      position: relative;
+      z-index: 2;
+      display: block;
+    }
+
+    /* Dense Smoke & Contrail Plumes Anchored Directly to Left & Right Wing Turbines */
+    .wing-trail-column {
+      position: absolute;
+      top: 57.5%;
+      width: 84px;
+      height: 460px;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    .wing-trail-left {
+      left: 34.17%;
+    }
+
+    .wing-trail-right {
+      left: 65.83%;
+    }
+
+    /* Long tapered lingering contrail ribbon behind each wing turbine */
+    .turbine-core-jet {
+      width: 18px;
+      height: 170px;
+      border-radius: 999px;
+      background: linear-gradient(
+        180deg,
+        rgba(244, 176, 146, 0.94) 0%,
+        rgba(255, 252, 248, 0.94) 14%,
+        rgba(244, 248, 252, 0.78) 46%,
+        rgba(232, 238, 244, 0.36) 78%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      filter: blur(3.5px);
+      transform-origin: top center;
+      will-change: transform, opacity;
+    }
+
+    /* Soft billowing cloud/smoke puffs lingering and dispersing smoothly */
+    .turbine-cloud-puff {
+      position: absolute;
+      top: 4px;
+      border-radius: 999px;
+      background: radial-gradient(
+        circle at 46% 35%,
+        rgba(255, 255, 255, 0.96) 0%,
+        rgba(240, 244, 248, 0.84) 44%,
+        rgba(216, 226, 234, 0.42) 72%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      filter: blur(6.5px);
+      will-change: transform, opacity;
+    }
+
+    .puff-s1 { width: 20px; height: 28px; }
+    .puff-s2 { width: 28px; height: 40px; }
+    .puff-s3 { width: 38px; height: 52px; }
+    .puff-s4 { width: 48px; height: 64px; }
+    .puff-s5 { width: 58px; height: 78px; }
+    .puff-s6 { width: 68px; height: 90px; }
+    .puff-s7 { width: 78px; height: 104px; }
+    .puff-s8 { width: 88px; height: 118px; }
+
+    /* Soft Smoke / Cloud Dissipation Reveal for Logistics Text */
+    .logistics-reveal-wrap {
+      position: relative;
+      z-index: 4;
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 26px 16px 12px;
+    }
+
+    /* Soft mist aura appears ONLY once text is revealed so mountains stay pure beforehand */
+    .logistics-reveal-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -14px -20px;
+      border-radius: 999px;
+      background: radial-gradient(
+        ellipse 88% 82% at 50% 54%,
+        rgba(246, 243, 236, 0.9) 0%,
+        rgba(246, 243, 236, 0.66) 52%,
+        rgba(246, 243, 236, 0) 82%
+      );
+      opacity: 0;
+      transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .logistics-reveal-wrap.revealed::before {
+      opacity: 1;
+    }
+
+    /* Soft cloud/smoke veil that blooms and dissipates smoothly as text emerges */
+    .smoke-veil-layer {
+      position: absolute;
+      inset: -24px -32px;
+      pointer-events: none;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: scale(0.92) translateY(10px);
+      transition:
+        opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .smoke-veil-layer.blooming {
+      opacity: 0.95;
+      transform: scale(1.02) translateY(0);
+    }
+
+    .smoke-veil-layer.dissipated {
+      opacity: 0;
+      transform: scale(1.24) translateY(-20px);
+    }
+
+    .smoke-wisp {
+      position: absolute;
+      border-radius: 999px;
+      background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.95) 0%,
+        rgba(244, 244, 242, 0.78) 46%,
+        rgba(246, 243, 236, 0) 76%
+      );
+      filter: blur(20px);
+    }
+
+    .smoke-wisp-1 { width: 64%; height: 130px; left: 4%; top: 8%; }
+    .smoke-wisp-2 { width: 66%; height: 140px; right: 4%; top: 14%; }
+    .smoke-wisp-3 { width: 78%; height: 120px; left: 11%; bottom: 4%; }
+
+    .logistics-copy {
+      position: relative;
+      z-index: 4;
+      padding: 0 8px;
+    }
+
+    /* Strictly hidden / opacity 0 BEFORE scroll trigger */
+    .logistics-reveal {
+      opacity: 0;
+      visibility: hidden;
+      filter: blur(12px);
+      transform: translateY(22px) scale(0.985);
+      transition:
+        opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 0.85s;
+    }
+
+    .logistics-reveal.is-shown {
+      opacity: 1;
+      visibility: visible;
+      filter: blur(0px);
+      transform: translateY(0) scale(1);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.95s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 0s;
+    }
+
+    .logistics-reveal[data-stagger="1"].is-shown { transition-delay: 0.04s; }
+    .logistics-reveal[data-stagger="2"].is-shown { transition-delay: 0.16s; }
+    .logistics-reveal[data-stagger="3"].is-shown { transition-delay: 0.30s; }
+    .logistics-reveal[data-stagger="4"].is-shown { transition-delay: 0.44s; }
+
+    .eyebrow-orange {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 12px;
+    }
+
+    .editorial-h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.15rem, 8.5vw, 3.35rem);
+      font-weight: 500;
+      line-height: 1.04;
+      text-transform: uppercase;
+      color: var(--ink-dark);
+    }
+
+    .editorial-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.35rem, 5.5vw, 1.95rem);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #263830;
+      margin-top: 14px;
+    }
+
+    .editorial-italic-accent {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.35rem, 5.4vw, 1.85rem);
+      color: var(--terracotta);
+      margin-top: 10px;
+      min-height: 30px;
+    }
+
+    .typewriter-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.05em;
+      background: var(--terracotta);
+      margin-left: 3px;
+      vertical-align: -0.1em;
+      animation: blinkCursor 0.9s steps(1, end) infinite;
+    }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* Realistic 3D-Shaded Interactive Globe with Real Map Texture & Landmass Typography */
+    .globe-wrapper {
+      position: relative;
+      width: min(286px, 78vw);
+      height: min(286px, 78vw);
+      margin: 22px auto 12px;
+      border-radius: 50%;
+      box-shadow:
+        0 28px 54px rgba(10, 22, 18, 0.42),
+        0 0 0 6px rgba(255, 255, 255, 0.5),
+        0 0 28px rgba(102, 198, 222, 0.28);
+      overflow: hidden;
+      cursor: grab;
+      touch-action: pan-y;
+      background: radial-gradient(circle at 30% 25%, #2D839C 0%, #10495C 48%, #07222D 82%, #031118 100%);
+    }
+
+    .globe-wrapper:active {
+      cursor: grabbing;
+    }
+
+    .globe-sphere {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+
+    /* Seamless 2-cycle world map strip (400% total width => 200% per 360deg world cycle) */
+    .globe-map-track {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 400%;
+      height: 100%;
+      display: flex;
+      will-change: transform;
+    }
+
+    .globe-map-cycle {
+      position: relative;
+      width: 50%;
+      height: 100%;
+      flex-shrink: 0;
+    }
+
+    .globe-map-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Animated Typography Placed Directly Over the Green Landmass */
+    .landmass-typography-overlay {
+      position: absolute;
+      top: 23%;
+      left: 14%;
+      width: 24%;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0.96;
+      transform: scale(1);
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+
+    .globe-wrapper.in-view .landmass-typography-overlay {
+      animation: landmassPulse 4.2s ease-in-out infinite;
+    }
+
+    @keyframes landmassPulse {
+      0%, 100% { transform: scale(1) translateY(0); }
+      50% { transform: scale(1.04) translateY(-2px); }
+    }
+
+    .landmass-kicker {
+      display: block;
+      font-size: 7px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #FFF4D8;
+      text-shadow: 0 1px 4px rgba(8, 22, 14, 0.9);
+      margin-bottom: 2px;
+    }
+
+    .landmass-headline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 0.98;
+      color: #FFFFFF;
+      text-shadow: 0 2px 8px rgba(8, 22, 14, 0.92);
+    }
+
+    /* Spherical Curvature Graticule + 3D Atmospheric Shading Overlays */
+    .globe-curvature-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 3;
+      opacity: 0.42;
+    }
+
+    .globe-atmosphere {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 4;
+      background:
+        radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.08) 26%, rgba(255, 255, 255, 0) 52%),
+        radial-gradient(circle at 76% 78%, rgba(2, 10, 14, 0.72) 0%, rgba(4, 18, 24, 0.25) 45%, rgba(4, 18, 24, 0) 70%);
+      box-shadow:
+        inset -28px -24px 48px rgba(2, 10, 14, 0.85),
+        inset 16px 14px 32px rgba(162, 232, 244, 0.38),
+        inset 0 0 14px rgba(122, 214, 232, 0.36);
+    }
+
+    .scroll-rotate-label {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    /* 2x2 Stats Grid (Count-Up + Clean Reset/Replay on Scroll) */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      max-width: 460px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .stat-card {
+      background: var(--forest);
+      color: var(--ink-light);
+      border-radius: 18px;
+      padding: 24px 18px;
+      text-align: left;
+    }
+
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 44px;
+      font-weight: 500;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .stat-num.accent {
+      color: #E37B54;
+    }
+
+    .stat-desc {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(245, 242, 235, 0.76);
+    }
+
+    /* ===================================================================== */
+    /* 5. DESTINATIONS & CLIENT-EDITABLE TOUR_PACKAGES                      */
+    /* ===================================================================== */
+    .section-pad {
+      padding: 56px 20px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    #destinations.section-pad {
+      padding-bottom: 28px;
+    }
+
+    #packagesSection.section-pad {
+      padding-top: 28px;
+      padding-bottom: 52px;
+    }
+
+    .section-title-mixed {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 10vw, 4rem);
+      font-weight: 500;
+      line-height: 1.02;
+      margin: 10px 0 16px;
+    }
+
+    .section-title-mixed em {
+      font-style: italic;
+      color: var(--terracotta);
+    }
+
+    .body-copy {
+      font-size: 16px;
+      color: var(--ink-muted);
+      margin-bottom: 28px;
+      max-width: 520px;
+    }
+
+    .dest-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .dest-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .dest-card {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      height: 360px;
+      display: flex;
+      align-items: flex-end;
+      padding: 24px;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .dest-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      transition: transform 0.5s ease;
+    }
+
+    .dest-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .dest-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 35%, rgba(10, 18, 14, 0.85) 100%);
+      z-index: 1;
+    }
+
+    .dest-card-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .dest-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.05;
+    }
+
+    .dest-card p {
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.82);
+      margin-top: 4px;
+    }
+
+    .circle-arrow {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      background: rgba(18, 35, 28, 0.35);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 16px;
+    }
+
+    .circle-arrow.active-orange {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .filter-btn {
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid #C8C4B8;
+      background: transparent;
+      color: var(--ink-dark);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .filter-btn.active {
+      background: var(--forest);
+      color: #FFFFFF;
+      border-color: var(--forest);
+    }
+
+    .packages-scroll {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .pkg-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(20, 34, 28, 0.08);
+      box-shadow: 0 10px 24px rgba(18, 35, 28, 0.06);
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .pkg-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px rgba(18, 35, 28, 0.11);
+    }
+
+    .pkg-img-box {
+      position: relative;
+      height: 230px;
+    }
+
+    .pkg-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pkg-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(246, 243, 236, 0.94);
+      color: var(--ink-dark);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .pkg-body {
+      padding: 20px;
+    }
+
+    .pkg-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .pkg-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      font-weight: 500;
+    }
+
+    .pkg-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .pkg-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    /* ===================================================================== */
+    /* 6. DARK FOREST STORY BAND (03) WITH SPINNING CIRCULAR BADGE         */
+    /* ===================================================================== */
+    .dark-forest-band {
+      background: var(--forest);
+      color: var(--ink-light);
+      padding: 64px 20px;
+      position: relative;
+    }
+
+    .dark-forest-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .story-outline-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      border: 1px solid rgba(245, 242, 235, 0.28);
+      color: var(--ink-light);
+      text-decoration: none;
+      font-size: 14px;
+      margin-top: 22px;
+    }
+
+    .rotating-stamp-wrap {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      margin: 26px 0 0 auto;
+      display: grid;
+      place-items: center;
+    }
+
+    .stamp-ring-spin {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      animation: spinStamp 14s linear infinite;
+      will-change: transform;
+    }
+
+    @keyframes spinStamp {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .stamp-center-text {
+      position: relative;
+      z-index: 2;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 22px;
+      line-height: 1.05;
+      text-align: center;
+      color: #F5F2EB;
+    }
+
+    /* ===================================================================== */
+    /* 7. WHY TRAVEL PARTNER (04), TESTIMONIAL & DIRECT LAMP FORM          */
+    /* ===================================================================== */
+    .pillar-dark-card {
+      background: var(--forest);
+      color: var(--ink-light);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .pillar-num-orange {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--terracotta);
+      letter-spacing: 0.14em;
+      margin-bottom: 14px;
+    }
+
+    .pillar-item {
+      padding: 24px 4px;
+      border-bottom: 1px solid rgba(20, 34, 28, 0.14);
+    }
+
+    .pillar-item:last-child {
+      border-bottom: none;
+    }
+
+    .pillar-row-head {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .pillar-idx {
+      font-size: 12px;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+
+    .pillar-item h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 500;
+    }
+
+    .testimonial-box {
+      padding: 52px 20px;
+      text-align: center;
+      background: var(--cream-soft);
+    }
+
+    .quote-serif {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.9rem, 7.5vw, 2.85rem);
+      line-height: 1.16;
+      max-width: 540px;
+      margin: 0 auto 20px;
+    }
+
+    .quote-serif em {
+      font-style: italic;
+      color: var(--terracotta);
+    }
+
+    .lamp-booking-band {
+      background: var(--forest);
+      color: var(--ink-light);
+      padding: 54px 20px 104px;
+      text-align: center;
+      transition: background 0.45s ease;
+    }
+
+    .lamp-booking-band.desk-lit {
+      background: radial-gradient(circle at 50% 240px, #254032 0%, #15281F 52%, var(--forest-deep) 100%);
+    }
+
+    /* Headings & description cleanly separated ABOVE the lamp so nothing overlaps */
+    .lamp-heading-group {
+      position: relative;
+      z-index: 2;
+      max-width: 520px;
+      margin: 0 auto 22px;
+    }
+
+    /* Dedicated pendant lamp + pull-cord + cone zone immediately above the form */
+    .lamp-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      margin: 0 auto;
+      width: 100%;
+      max-width: 520px;
+      padding-bottom: 12px;
+    }
+
+    .lamp-fixture-group {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lamp-ceiling-stem {
+      width: 2px;
+      height: 18px;
+      background: linear-gradient(180deg, rgba(232, 192, 106, 0.25), #E8C06A);
+    }
+
+    .lamp-cap {
+      width: 30px;
+      height: 10px;
+      background: #E8C06A;
+      border-radius: 6px 6px 0 0;
+      margin: 0 auto;
+    }
+
+    .lamp-shade {
+      width: 126px;
+      height: 56px;
+      background: linear-gradient(180deg, #E37951 0%, var(--terracotta) 100%);
+      border-radius: 64px 64px 12px 12px;
+      position: relative;
+      z-index: 4;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.38);
+    }
+
+    .lamp-bulb-glow {
+      width: 34px;
+      height: 12px;
+      margin: -4px auto 0;
+      border-radius: 0 0 18px 18px;
+      background: rgba(255, 224, 152, 0.32);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .lamp-stage.lamp-on .lamp-bulb-glow {
+      background: #FFF1C2;
+      box-shadow: 0 0 22px 8px rgba(255, 226, 148, 0.65);
+    }
+
+    /* Interactive pull cord hanging cleanly in flow below the lamp bulb */
+    .pull-cord-btn {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 5;
+      padding: 0 18px 4px;
+    }
+
+    .cord-line {
+      width: 3px;
+      height: 44px;
+      background: #E8C06A;
+      transition: height 0.22s ease;
+    }
+
+    .pull-cord-btn.pulled .cord-line {
+      height: 58px;
+    }
+
+    .cord-knob {
+      width: 18px;
+      height: 24px;
+      border-radius: 9px;
+      background: var(--terracotta);
+      border: 2px solid #F6D38B;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+      transition: transform 0.2s ease;
+    }
+
+    .pull-cord-btn:hover .cord-knob {
+      transform: translateY(2px);
+    }
+
+    .cord-knob::after {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #F6D38B;
+    }
+
+    .lamp-status-hint {
+      position: relative;
+      z-index: 4;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #E89C7B;
+      margin: 10px 0 0;
+    }
+
+    /* Warm light cone pouring down from beneath the shade to the top of the booking drawer */
+    .lamp-cone {
+      position: absolute;
+      top: 84px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(480px, 94vw);
+      height: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 232, 174, 0.52) 0%,
+        rgba(248, 224, 165, 0.24) 60%,
+        rgba(248, 224, 165, 0.05) 100%
+      );
+      clip-path: polygon(37% 0%, 63% 0%, 100% 100%, 0% 100%);
+      transition: height 0.38s ease, opacity 0.38s ease;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .lamp-stage.lamp-on .lamp-cone {
+      height: calc(100% - 84px);
+      opacity: 1;
+    }
+
+    /* Form opens immediately beneath the lamp with zero extra gap */
+    .booking-drawer {
+      position: relative;
+      z-index: 3;
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--cream);
+      color: var(--ink-dark);
+      border-radius: 22px;
+      padding: 24px 20px;
+      text-align: left;
+      display: none;
+      box-shadow:
+        0 -8px 34px rgba(255, 228, 164, 0.26),
+        0 24px 50px rgba(0, 0, 0, 0.45);
+      border-top: 2px solid rgba(255, 232, 176, 0.65);
+    }
+
+    .booking-drawer.open {
+      display: block;
+      animation: drawerReveal 0.35s ease;
+    }
+
+    @keyframes drawerReveal {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #3D4B44;
+      margin-bottom: 7px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1px solid #D4CFC3;
+      background: #FFFFFF;
+      font-family: inherit;
+      font-size: 15px;
+      color: var(--ink-dark);
+    }
+
+    .submit-journey-btn {
+      width: 100%;
+      padding: 16px 20px;
+      border: none;
+      border-radius: 12px;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    /* Floating Direct Email Button */
+    .floating-email {
+      position: fixed;
+      right: 16px;
+      bottom: 72px;
+      z-index: 70;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--forest);
+      color: var(--cream);
+      border: 1px solid rgba(217, 107, 67, 0.65);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .floating-email:hover {
+      background: #1B342A;
+      transform: translateY(-1px);
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      right: 16px;
+      bottom: 18px;
+      z-index: 70;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #25D366;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1) Top Header & Navigation Drawer -->
+  <header class="site-header">
+    <a href="#top" class="brand-left">
+      <img
+        class="brand-logo-img"
+        src="true-walk-logo.png"
+        alt="True W Travel - Your Travel Partner"
+        onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 320 160%22%3E%3Crect width=%22320%22 height=%22160%22 fill=%22%23102B1E%22/%3E%3Cpath d=%22M112 62 L144 38 L160 50 M136 58 L178 26 L216 54 M192 48 L220 38 L272 64%22 fill=%22none%22 stroke=%22%23DFC078%22 stroke-width=%224.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%2222%22 y=%2294%22 fill=%22%23F5F0DF%22 font-family=%22Georgia, serif%22 font-size=%2240%22 font-weight=%22700%22%3ETrue%3C/text%3E%3Cpath d=%22M56 76 C84 74 102 62 114 78 L128 106 L146 72 L164 106 L180 74 C190 64 204 72 214 70%22 fill=%22none%22 stroke=%22%23DFC078%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%22186%22 y=%2294%22 fill=%22%23F5F0DF%22 font-family=%22Georgia, serif%22 font-size=%2240%22 font-weight=%22700%22%3ETravel%3C/text%3E%3Ctext x=%22160%22 y=%22130%22 text-anchor=%22middle%22 fill=%22%23DFC078%22 font-family=%22Arial, sans-serif%22 font-size=%2213.5%22 font-weight=%22600%22 letter-spacing=%223.5%22%3EYOUR TRAVEL PARTNER%3C/text%3E%3C/svg%3E';"
+      />
+      <div>
+        <div class="brand-title">TRUE WALK TRAVEL</div>
+        <div class="brand-sub" style="font-weight: 400;">YOUR TRAVEL PARTNER</div>
+      </div>
+    </a>
+    <button type="button" class="brand-circle-btn" id="menuJumpBtn" aria-label="Open navigation menu" title="Menu">☰</button>
+  </header>
+
+  <aside class="nav-drawer-backdrop" id="navDrawer" aria-hidden="true">
+    <div class="nav-drawer-panel">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img
+              class="brand-logo-img"
+              src="true-walk-logo.png"
+              alt="True W Travel - Your Travel Partner"
+              onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 320 160%22%3E%3Crect width=%22320%22 height=%22160%22 fill=%22%23102B1E%22/%3E%3Cpath d=%22M112 62 L144 38 L160 50 M136 58 L178 26 L216 54 M192 48 L220 38 L272 64%22 fill=%22none%22 stroke=%22%23DFC078%22 stroke-width=%224.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%2222%22 y=%2294%22 fill=%22%23F5F0DF%22 font-family=%22Georgia, serif%22 font-size=%2240%22 font-weight=%22700%22%3ETrue%3C/text%3E%3Cpath d=%22M56 76 C84 74 102 62 114 78 L128 106 L146 72 L164 106 L180 74 C190 64 204 72 214 70%22 fill=%22none%22 stroke=%22%23DFC078%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Ctext x=%22186%22 y=%2294%22 fill=%22%23F5F0DF%22 font-family=%22Georgia, serif%22 font-size=%2240%22 font-weight=%22700%22%3ETravel%3C/text%3E%3Ctext x=%22160%22 y=%22130%22 text-anchor=%22middle%22 fill=%22%23DFC078%22 font-family=%22Arial, sans-serif%22 font-size=%2213.5%22 font-weight=%22600%22 letter-spacing=%223.5%22%3EYOUR TRAVEL PARTNER%3C/text%3E%3C/svg%3E';"
+            />
+            <div>
+              <div class="brand-title">TRUE WALK TRAVEL</div>
+              <div class="brand-sub" style="font-weight: 400;">YOUR TRAVEL PARTNER</div>
+            </div>
+          </div>
+          <button type="button" class="brand-circle-btn" id="closeDrawerBtn" aria-label="Close menu">✕</button>
+        </div>
+        <nav>
+          <a href="#destinations" class="nav-drawer-link">01 Where To? <span>↗</span></a>
+          <a href="#packagesSection" class="nav-drawer-link">02 Find Your Way <span>↗</span></a>
+          <a href="#storySection" class="nav-drawer-link">03 Our Way <span>↗</span></a>
+          <a href="#whySection" class="nav-drawer-link">04 Why Us <span>↗</span></a>
+          <a href="#bookingSection" class="nav-drawer-link">Plan Journey <span>↗</span></a>
+        </nav>
+      </div>
+      <div style="font-size:12px;color:rgba(245,242,235,0.7);letter-spacing:0.12em;">
+        CURATED INDIAN &amp; BEYOND EXPEDITIONS
+      </div>
+    </div>
+  </aside>
+
+  <!-- 2) Hero Section & Continuous Horizontal Marquee Strip -->
+  <section id="top" class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-pill">
+        <span class="hero-pill-dot"></span>
+        <span>Curated journeys, India &amp; beyond • 2026</span>
+      </div>
+
+      <h1 class="hero-h1">
+        Go further.<br />
+        Feel <em>more.</em>
+      </h1>
+
+      <p class="hero-lead">
+        Places that stay with you. Thoughtfully planned road expeditions and high mountain journeys across the subcontinent, made human.
+      </p>
+
+      <button type="button" class="btn-cream" id="heroPlanBtn">
+        <span>Plan your journey</span>
+        <span>↗</span>
+      </button>
+
+      <button type="button" class="btn-glass-dark" id="watchFilmBtn">
+        <span>▶</span>
+        <span>Watch our film</span>
+      </button>
+    </div>
+
+    <div class="hero-bottom-bar">
+      <div class="hero-progress-wrap">
+        <span>01 / 04</span>
+        <div class="hero-progress-track">
+          <div class="hero-progress-fill" id="heroProgressFill"></div>
+        </div>
+      </div>
+      <div>Scroll to fly ↓</div>
+    </div>
+  </section>
+
+  <div class="destination-marquee" aria-label="Featured Destinations">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>HIMALAYAS</span><span class="marquee-star">✦</span>
+        <span>RAJASTHAN</span><span class="marquee-star">✦</span>
+        <span>KERALA</span><span class="marquee-star">✦</span>
+        <span>LADAKH</span><span class="marquee-star">✦</span>
+        <span>UDAIPUR</span><span class="marquee-star">✦</span>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span>HIMALAYAS</span><span class="marquee-star">✦</span>
+        <span>RAJASTHAN</span><span class="marquee-star">✦</span>
+        <span>KERALA</span><span class="marquee-star">✦</span>
+        <span>LADAKH</span><span class="marquee-star">✦</span>
+        <span>UDAIPUR</span><span class="marquee-star">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3) Full-Bleed Top-Down Aerial Flight Stage + Smoke Reveal + Realistic 3D Globe + Stats -->
+  <section class="flight-globe-stage" id="globeStageSection">
+    <div class="aerial-flight-zone">
+      <div class="aerial-scroll-track" id="aerialScrollTrack">
+        <div class="aerial-sticky-stage" id="aerialStickyStage">
+          <img
+            class="aerial-bg-img"
+            src="https://images.unsplash.com/photo-1469281711456-015e176991ab?auto=format&fit=crop&w=1800&q=85"
+            alt="Top-down aerial view of rugged mountain peaks and cloud mist"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1800&q=80';"
+          />
+          <div class="aerial-mist-layer" aria-hidden="true"></div>
+
+          <!-- Realistic larger top-down jet ascending strictly vertically along flight path -->
+          <div class="scroll-plane-wrap" id="scrollPlane">
+            <!-- Dense lingering smoke/contrail trails emerging directly from left & right wing turbines -->
+            <div class="wing-trail-column wing-trail-left" id="leftTurbineTrail" aria-hidden="true">
+              <div class="turbine-core-jet" id="leftCoreJet"></div>
+              <div class="turbine-cloud-puff puff-s1" id="leftPuff1"></div>
+              <div class="turbine-cloud-puff puff-s2" id="leftPuff2"></div>
+              <div class="turbine-cloud-puff puff-s3" id="leftPuff3"></div>
+              <div class="turbine-cloud-puff puff-s4" id="leftPuff4"></div>
+              <div class="turbine-cloud-puff puff-s5" id="leftPuff5"></div>
+              <div class="turbine-cloud-puff puff-s6" id="leftPuff6"></div>
+              <div class="turbine-cloud-puff puff-s7" id="leftPuff7"></div>
+              <div class="turbine-cloud-puff puff-s8" id="leftPuff8"></div>
+            </div>
+
+            <div class="wing-trail-column wing-trail-right" id="rightTurbineTrail" aria-hidden="true">
+              <div class="turbine-core-jet" id="rightCoreJet"></div>
+              <div class="turbine-cloud-puff puff-s1" id="rightPuff1"></div>
+              <div class="turbine-cloud-puff puff-s2" id="rightPuff2"></div>
+              <div class="turbine-cloud-puff puff-s3" id="rightPuff3"></div>
+              <div class="turbine-cloud-puff puff-s4" id="rightPuff4"></div>
+              <div class="turbine-cloud-puff puff-s5" id="rightPuff5"></div>
+              <div class="turbine-cloud-puff puff-s6" id="rightPuff6"></div>
+              <div class="turbine-cloud-puff puff-s7" id="rightPuff7"></div>
+              <div class="turbine-cloud-puff puff-s8" id="rightPuff8"></div>
+            </div>
+
+            <!-- Detailed Realistic Top-Down Commercial / Expedition Twin-Jet Aircraft -->
+            <svg class="plane-svg" viewBox="0 0 240 240" width="100%" height="100%" fill="none">
+              <defs>
+                <linearGradient id="fuselageMetal" x1="106" y1="22" x2="134" y2="22" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#BAC5D0" />
+                  <stop offset="28%" stop-color="#EFF4F8" />
+                  <stop offset="50%" stop-color="#FFFFFF" />
+                  <stop offset="72%" stop-color="#DFE7EE" />
+                  <stop offset="100%" stop-color="#9CA9B7" />
+                </linearGradient>
+                <linearGradient id="wingLeftGrad" x1="112" y1="88" x2="16" y2="152" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFFFFF" />
+                  <stop offset="55%" stop-color="#E4ECF2" />
+                  <stop offset="100%" stop-color="#B9C6D2" />
+                </linearGradient>
+                <linearGradient id="wingRightGrad" x1="128" y1="88" x2="224" y2="152" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F7FAFC" />
+                  <stop offset="55%" stop-color="#D7E1EA" />
+                  <stop offset="100%" stop-color="#A8B6C4" />
+                </linearGradient>
+                <linearGradient id="turbineCowling" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#1E2B37" />
+                  <stop offset="35%" stop-color="#5B6B7C" />
+                  <stop offset="55%" stop-color="#8A99A8" />
+                  <stop offset="100%" stop-color="#16212B" />
+                </linearGradient>
+                <linearGradient id="cockpitGlass" x1="112" y1="28" x2="128" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#0F1C24" />
+                  <stop offset="50%" stop-color="#2D4A59" />
+                  <stop offset="100%" stop-color="#0A141A" />
+                </linearGradient>
+              </defs>
+
+              <!-- Engine Under-Wing Pylons -->
+              <rect x="79" y="106" width="6" height="22" rx="2" fill="#7D8C9B" />
+              <rect x="155" y="106" width="6" height="22" rx="2" fill="#7D8C9B" />
+
+              <!-- Main Swept Wings with Realistic Shading & Flap Panel Lines -->
+              <path d="M111 82 L16 138 L15 152 L111 124 Z" fill="url(#wingLeftGrad)" stroke="#95A4B3" stroke-width="1.2" stroke-linejoin="round" />
+              <path d="M129 82 L224 138 L225 152 L129 124 Z" fill="url(#wingRightGrad)" stroke="#95A4B3" stroke-width="1.2" stroke-linejoin="round" />
+
+              <!-- Wing Flap & Aileron Seam Details -->
+              <path d="M107 118 L24 146" stroke="rgba(90,108,125,0.45)" stroke-width="1" />
+              <path d="M133 118 L216 146" stroke="rgba(90,108,125,0.45)" stroke-width="1" />
+              <path d="M98 92 L46 124" stroke="rgba(255,255,255,0.75)" stroke-width="1.2" />
+              <path d="M142 92 L194 124" stroke="rgba(255,255,255,0.65)" stroke-width="1.2" />
+
+              <!-- Wingtips / Winglets -->
+              <path d="M16 138 L8 130 L15 152 Z" fill="#D96B43" />
+              <path d="M224 138 L232 130 L225 152 Z" fill="#D96B43" />
+
+              <!-- Left Turbofan Engine / Wing Turbine (Centered at x=82 => 34.17%) -->
+              <rect x="74" y="104" width="16" height="32" rx="7" fill="url(#turbineCowling)" stroke="#334155" stroke-width="1" />
+              <ellipse cx="82" cy="105" rx="7.2" ry="2.6" fill="#CBD5E1" stroke="#475569" stroke-width="0.9" />
+              <ellipse cx="82" cy="105" rx="5.2" ry="1.6" fill="#0F172A" />
+              <path d="M76 134 L88 134 L86 140 L78 140 Z" fill="#334155" />
+              <ellipse cx="82" cy="140" rx="4.2" ry="1.6" fill="#E88A66" opacity="0.9" />
+
+              <!-- Right Turbofan Engine / Wing Turbine (Centered at x=158 => 65.83%) -->
+              <rect x="150" y="104" width="16" height="32" rx="7" fill="url(#turbineCowling)" stroke="#334155" stroke-width="1" />
+              <ellipse cx="158" cy="105" rx="7.2" ry="2.6" fill="#CBD5E1" stroke="#475569" stroke-width="0.9" />
+              <ellipse cx="158" cy="105" rx="5.2" ry="1.6" fill="#0F172A" />
+              <path d="M152 134 L164 134 L162 140 L154 140 Z" fill="#334155" />
+              <ellipse cx="158" cy="140" rx="4.2" ry="1.6" fill="#E88A66" opacity="0.9" />
+
+              <!-- Horizontal Tailplane Stabilizers -->
+              <path d="M114 172 L76 196 L76 205 L114 191 Z" fill="url(#wingLeftGrad)" stroke="#95A4B3" stroke-width="1" />
+              <path d="M126 172 L164 196 L164 205 L126 191 Z" fill="url(#wingRightGrad)" stroke="#95A4B3" stroke-width="1" />
+
+              <!-- Main Cylindrical Fuselage -->
+              <path d="M120 16 C111 16 107 34 107 62 L107 174 C107 188 113 203 120 212 C127 203 133 188 133 174 L133 62 C133 34 129 16 120 16 Z" fill="url(#fuselageMetal)" stroke="#94A3B8" stroke-width="1.2" />
+
+              <!-- Wing Root Fairings -->
+              <path d="M107 78 C102 92 102 118 107 132 Z" fill="#CBD5E1" opacity="0.7" />
+              <path d="M133 78 C138 92 138 118 133 132 Z" fill="#94A3B8" opacity="0.55" />
+
+              <!-- Cockpit Multi-Pane Windshield & Side Windows -->
+              <path d="M120 26 C114 26 111 31 110 36 L114 39 C116 35 118 33 120 33 C122 33 124 35 126 39 L130 36 C129 31 126 26 120 26 Z" fill="url(#cockpitGlass)" />
+              <path d="M120 26 L120 34" stroke="#94A3B8" stroke-width="0.9" />
+
+              <!-- Subtle Cabin Window Lines & Brand Livery Stripe -->
+              <line x1="110.2" y1="52" x2="110.2" y2="164" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="2.4 3.6" opacity="0.55" />
+              <line x1="129.8" y1="52" x2="129.8" y2="164" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="2.4 3.6" opacity="0.55" />
+              <rect x="118.4" y="42" width="3.2" height="128" rx="1.6" fill="#D96B43" opacity="0.92" />
+              <rect x="119.5" y="42" width="1" height="128" fill="#12231C" opacity="0.45" />
+
+              <!-- Vertical Tail Stabilizer Fin (Top-Down Ridge + Shadow) -->
+              <path d="M120 162 L123 213 L120 217 L117 213 Z" fill="#12231C" />
+              <path d="M120 166 L121.6 211 L120 215 L118.4 211 Z" fill="#D96B43" />
+              <path d="M123 176 L133 208 L123 213 Z" fill="rgba(15,23,42,0.16)" />
+            </svg>
+          </div>
+
+          <!-- Soft Smoke / Cloud Dissipation Reveal for Logistics Text (Hidden Initially) -->
+          <div class="logistics-reveal-wrap" id="logisticsRevealWrap">
+            <div class="smoke-veil-layer" id="smokeVeilLayer" aria-hidden="true">
+              <div class="smoke-wisp smoke-wisp-1"></div>
+              <div class="smoke-wisp smoke-wisp-2"></div>
+              <div class="smoke-wisp smoke-wisp-3"></div>
+            </div>
+
+            <div class="logistics-copy" id="logisticsCopy">
+              <h2 class="editorial-h2 logistics-reveal" data-stagger="2" id="logisticsHeading">WE PLAN, ORGANIZE<br />AND MANAGE</h2>
+              <div class="editorial-sub logistics-reveal" data-stagger="3" id="logisticsSub">YOUR NEXT ADVENTURE<br />AROUND THE WORLD</div>
+              <div class="editorial-italic-accent logistics-reveal" data-stagger="4" id="logisticsTypewriterWrap">
+                <span id="logisticsTypewriterText"></span><span class="typewriter-cursor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Realistic 3D-Shaded Interactive Globe with Real Map Texture & Landmass Typography -->
+    <div class="globe-wrapper" id="globeWrapper" title="Drag or scroll to rotate globe">
+      <div class="globe-sphere" id="globeSphere">
+        <div class="globe-map-track" id="globeMapTrack">
+          <!-- Cycle 1 of seamless equirectangular world landmass map -->
+          <div class="globe-map-cycle">
+            <svg class="globe-map-svg" viewBox="0 0 1000 500" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="landGreenGradA" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#87B962" />
+                  <stop offset="52%" stop-color="#58873B" />
+                  <stop offset="100%" stop-color="#355A23" />
+                </linearGradient>
+                <linearGradient id="landWarmGradA" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#C9A86A" />
+                  <stop offset="100%" stop-color="#769A4E" />
+                </linearGradient>
+                <filter id="coastalGlowA" x="-10%" y="-10%" width="120%" height="120%">
+                  <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#5EEAD4" flood-opacity="0.38" />
+                </filter>
+              </defs>
+              <!-- Ocean currents subtle tone -->
+              <rect width="1000" height="500" fill="transparent" />
+              <!-- Europe + Eurasia + India + East Asia (Front Center Landmass) -->
+              <path filter="url(#coastalGlowA)" fill="url(#landGreenGradA)" d="M125,95 C148,74 195,70 232,78 C275,65 348,66 404,92 C448,110 470,138 456,172 C442,202 414,225 390,224 C370,223 360,204 345,204 C330,204 318,242 292,262 C272,276 260,256 250,238 C236,214 218,208 202,216 C188,224 166,204 152,188 C134,174 110,162 114,132 Z" />
+              <!-- Lush Highland Topographic Relief Overlay on Asia/Himalayas -->
+              <path fill="#A1CE79" opacity="0.48" d="M180,104 C222,94 275,96 318,118 C346,132 365,152 342,174 C318,195 274,196 242,184 C205,170 162,142 180,104 Z" />
+              <!-- Africa & Arabian Peninsula -->
+              <path filter="url(#coastalGlowA)" fill="url(#landWarmGradA)" d="M108,202 C142,190 184,198 202,226 C214,244 212,268 198,292 C182,320 174,368 148,392 C128,408 110,382 106,352 C102,322 86,298 76,274 C66,248 80,214 108,202 Z" />
+              <!-- Southeast Asia Islands & Australia -->
+              <path filter="url(#coastalGlowA)" fill="url(#landGreenGradA)" d="M362,258 C382,250 402,262 396,278 C386,288 364,280 362,258 Z" />
+              <path filter="url(#coastalGlowA)" fill="url(#landGreenGradA)" d="M394,306 C428,294 468,308 476,342 C482,368 456,390 422,388 C394,386 376,364 382,334 Z" />
+              <!-- Greenland -->
+              <path filter="url(#coastalGlowA)" fill="#B5D69C" opacity="0.88" d="M510,44 C544,34 576,46 572,78 C568,106 534,116 512,96 C496,82 492,52 510,44 Z" />
+              <!-- North America -->
+              <path filter="url(#coastalGlowA)" fill="url(#landGreenGradA)" d="M615,82 C664,66 734,70 784,96 C816,114 824,148 796,178 C772,204 750,218 738,242 C726,264 704,264 688,248 C666,226 632,208 612,182 C590,152 586,98 615,82 Z" />
+              <path fill="#A1CE79" opacity="0.42" d="M645,108 C692,98 742,108 758,138 C768,158 742,182 706,182 C672,182 630,150 645,108 Z" />
+              <!-- South America -->
+              <path filter="url(#coastalGlowA)" fill="url(#landGreenGradA)" d="M754,266 C788,256 828,274 846,308 C862,340 842,388 814,424 C792,452 768,448 764,416 C758,378 732,344 732,306 C732,282 740,270 754,266 Z" />
+              <!-- Flight Route Arcs -->
+              <path d="M270,196 Q345,120 426,336" fill="none" stroke="rgba(244,162,130,0.85)" stroke-width="2.2" stroke-dasharray="6 5" />
+              <path d="M150,256 Q210,164 282,192" fill="none" stroke="rgba(244,162,130,0.78)" stroke-width="2" stroke-dasharray="6 5" />
+              <path d="M282,192 Q490,96 704,164" fill="none" stroke="rgba(255,222,168,0.65)" stroke-width="1.8" stroke-dasharray="5 5" />
+              <circle cx="282" cy="192" r="5" fill="#F4A282" />
+              <circle cx="150" cy="256" r="4.5" fill="#F4A282" />
+              <circle cx="426" cy="336" r="4.5" fill="#F4A282" />
+              <circle cx="704" cy="164" r="4.5" fill="#F4A282" />
+            </svg>
+            <!-- Animated Typography on Primary Green Landmass -->
+            <div class="landmass-typography-overlay">
+              <span class="landmass-kicker">TRUE WALK TRAVEL</span>
+              <div class="landmass-headline">Explore Every<br />Horizon</div>
+            </div>
+          </div>
+
+          <!-- Cycle 2 (Identical seamless duplicate for infinite 360deg rotation) -->
+          <div class="globe-map-cycle" aria-hidden="true">
+            <svg class="globe-map-svg" viewBox="0 0 1000 500" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="landGreenGradB" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#87B962" />
+                  <stop offset="52%" stop-color="#58873B" />
+                  <stop offset="100%" stop-color="#355A23" />
+                </linearGradient>
+                <linearGradient id="landWarmGradB" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#C9A86A" />
+                  <stop offset="100%" stop-color="#769A4E" />
+                </linearGradient>
+                <filter id="coastalGlowB" x="-10%" y="-10%" width="120%" height="120%">
+                  <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#5EEAD4" flood-opacity="0.38" />
+                </filter>
+              </defs>
+              <rect width="1000" height="500" fill="transparent" />
+              <path filter="url(#coastalGlowB)" fill="url(#landGreenGradB)" d="M125,95 C148,74 195,70 232,78 C275,65 348,66 404,92 C448,110 470,138 456,172 C442,202 414,225 390,224 C370,223 360,204 345,204 C330,204 318,242 292,262 C272,276 260,256 250,238 C236,214 218,208 202,216 C188,224 166,204 152,188 C134,174 110,162 114,132 Z" />
+              <path fill="#A1CE79" opacity="0.48" d="M180,104 C222,94 275,96 318,118 C346,132 365,152 342,174 C318,195 274,196 242,184 C205,170 162,142 180,104 Z" />
+              <path filter="url(#coastalGlowB)" fill="url(#landWarmGradB)" d="M108,202 C142,190 184,198 202,226 C214,244 212,268 198,292 C182,320 174,368 148,392 C128,408 110,382 106,352 C102,322 86,298 76,274 C66,248 80,214 108,202 Z" />
+              <path filter="url(#coastalGlowB)" fill="url(#landGreenGradB)" d="M362,258 C382,250 402,262 396,278 C386,288 364,280 362,258 Z" />
+              <path filter="url(#coastalGlowB)" fill="url(#landGreenGradB)" d="M394,306 C428,294 468,308 476,342 C482,368 456,390 422,388 C394,386 376,364 382,334 Z" />
+              <path filter="url(#coastalGlowB)" fill="#B5D69C" opacity="0.88" d="M510,44 C544,34 576,46 572,78 C568,106 534,116 512,96 C496,82 492,52 510,44 Z" />
+              <path filter="url(#coastalGlowB)" fill="url(#landGreenGradB)" d="M615,82 C664,66 734,70 784,96 C816,114 824,148 796,178 C772,204 750,218 738,242 C726,264 704,264 688,248 C666,226 632,208 612,182 C590,152 586,98 615,82 Z" />
+              <path fill="#A1CE79" opacity="0.42" d="M645,108 C692,98 742,108 758,138 C768,158 742,182 706,182 C672,182 630,150 645,108 Z" />
+              <path filter="url(#coastalGlowB)" fill="url(#landGreenGradB)" d="M754,266 C788,256 828,274 846,308 C862,340 842,388 814,424 C792,452 768,448 764,416 C758,378 732,344 732,306 C732,282 740,270 754,266 Z" />
+              <path d="M270,196 Q345,120 426,336" fill="none" stroke="rgba(244,162,130,0.85)" stroke-width="2.2" stroke-dasharray="6 5" />
+              <path d="M150,256 Q210,164 282,192" fill="none" stroke="rgba(244,162,130,0.78)" stroke-width="2" stroke-dasharray="6 5" />
+              <path d="M282,192 Q490,96 704,164" fill="none" stroke="rgba(255,222,168,0.65)" stroke-width="1.8" stroke-dasharray="5 5" />
+              <circle cx="282" cy="192" r="5" fill="#F4A282" />
+              <circle cx="150" cy="256" r="4.5" fill="#F4A282" />
+              <circle cx="426" cy="336" r="4.5" fill="#F4A282" />
+              <circle cx="704" cy="164" r="4.5" fill="#F4A282" />
+            </svg>
+            <div class="landmass-typography-overlay">
+              <span class="landmass-kicker">TRUE WALK TRAVEL</span>
+              <div class="landmass-headline">Explore Every<br />Horizon</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curved 3D Spherical Graticule Grid -->
+        <svg class="globe-curvature-svg" viewBox="0 0 286 286">
+          <circle cx="143" cy="143" r="142" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+          <ellipse cx="143" cy="143" rx="52" ry="142" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+          <ellipse cx="143" cy="143" rx="104" ry="142" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
+          <line x1="143" y1="1" x2="143" y2="285" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+          <line x1="1" y1="143" x2="285" y2="143" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+          <path d="M18,86 Q143,104 268,86" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+          <path d="M18,200 Q143,182 268,200" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+        </svg>
+      </div>
+
+      <div class="globe-atmosphere"></div>
+    </div>
+
+    <div class="scroll-rotate-label">SCROLL OR DRAG TO ROTATE GLOBE</div>
+
+    <!-- 2x2 Stats Grid (Count-Up + Clean Reset/Replay on Scroll) -->
+    <div class="stats-grid" id="statsGrid">
+      <div class="stat-card">
+        <div class="stat-num" data-target="17" data-suffix="+">17+</div>
+        <div class="stat-desc">YEARS OF<br />CRAFTING<br />JOURNEYS</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num accent" data-target="16" data-suffix="+">16+</div>
+        <div class="stat-desc">CURATED<br />REGIONS &amp;<br />COUNTRIES</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-target="50000" data-suffix="+">50,000+</div>
+        <div class="stat-desc">HAPPY<br />TRAVELERS</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num accent" data-target="99" data-suffix="%">99%</div>
+        <div class="stat-desc">TRAVELER<br />RETURN RATE</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) 01 / WHERE TO? Destination Cards -->
+  <section class="section-pad" id="destinations">
+    <div class="eyebrow-orange">01 / WHERE TO?</div>
+    <h2 class="section-title-mixed">India, in<br /><em>all its moods.</em></h2>
+    <p class="body-copy">
+      From the hush of Himalayan mornings to the warm rhythm of the coast — we know the roads less travelled, and the moments worth taking them for.
+    </p>
+
+    <div class="dest-list">
+      <a href="#packagesSection" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80" alt="Himalayan North" onerror="this.onerror=null;this.src='https://placehold.co/800x600/12231C/F5F2EB?text=Himalayan+North';" />
+        <div class="dest-card-content">
+          <div>
+            <h3>Himalayan North</h3>
+            <p>01 Himachal • Uttarakhand</p>
+          </div>
+          <span class="circle-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="#packagesSection" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1000&q=80" alt="Royal Rajasthan" onerror="this.onerror=null;this.src='https://placehold.co/800x600/12231C/F5F2EB?text=Royal+Rajasthan';" />
+        <div class="dest-card-content">
+          <div>
+            <h3>Royal Rajasthan</h3>
+            <p>02 Jodhpur • Jaisalmer • Udaipur</p>
+          </div>
+          <span class="circle-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="#packagesSection" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1000&q=80" alt="Tropical South" onerror="this.onerror=null;this.src='https://placehold.co/800x600/12231C/F5F2EB?text=Tropical+South';" />
+        <div class="dest-card-content">
+          <div>
+            <h3>Tropical South</h3>
+            <p>03 Kerala • Tamil Nadu • Goa</p>
+          </div>
+          <span class="circle-arrow active-orange">↗</span>
+        </div>
+      </a>
+
+      <a href="#packagesSection" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1000&q=80" alt="Beyond Borders" onerror="this.onerror=null;this.src='https://placehold.co/800x600/12231C/F5F2EB?text=Beyond+Borders';" />
+        <div class="dest-card-content">
+          <div>
+            <h3>Beyond Borders</h3>
+            <p>04 Sri Lanka • Bhutan • Maldives</p>
+          </div>
+          <span class="circle-arrow">↗</span>
+        </div>
+      </a>
+
+      <a href="#packagesSection" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80" alt="North East" onerror="this.onerror=null;this.src='https://placehold.co/800x600/12231C/F5F2EB?text=North+East';" />
+        <div class="dest-card-content">
+          <div>
+            <h3>North East</h3>
+            <p>05 Meghalaya • Sikkim • Gangtok</p>
+          </div>
+          <span class="circle-arrow">↗</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 5) 02 / FIND YOUR WAY Filterable Packages -->
+  <section class="section-pad" id="packagesSection">
+    <div class="eyebrow-orange">02 / FIND YOUR WAY</div>
+    <h2 class="section-title-mixed">Journeys with<br /><em>a point of view.</em></h2>
+
+    <div class="filter-row" id="filterRow">
+      <button type="button" class="filter-btn active" data-filter="All">All journeys</button>
+      <button type="button" class="filter-btn" data-filter="Luxury">Luxury</button>
+      <button type="button" class="filter-btn" data-filter="Honeymoon">Honeymoon</button>
+      <button type="button" class="filter-btn" data-filter="Adventure">Adventure</button>
+      <button type="button" class="filter-btn" data-filter="Cultural and Wildlife">Cultural and Wildlife</button>
+    </div>
+
+    <div class="packages-scroll" id="packagesGrid"></div>
+  </section>
+
+  <!-- 6) 03 / THE TRUE WALK TRAVEL WAY -->
+  <section class="dark-forest-band" id="storySection">
+    <div class="dark-forest-inner">
+      <div class="eyebrow-orange">03 / THE TRUE WALK TRAVEL WAY</div>
+      <h2 class="font-editorial" style="font-size: clamp(2.5rem, 10vw, 3.8rem); line-height: 1.03; margin: 12px 0 20px;">
+        Travel is not<br />a checklist.
+      </h2>
+      <p style="color: rgba(245, 242, 235, 0.84); font-size: 16px; max-width: 500px;">
+        It's the chai shared with a stranger. The detour you didn't plan. The feeling of finding somewhere that feels like yours.
+      </p>
+
+      <a href="#bookingSection" class="story-outline-btn">
+        <span>Read our story</span>
+        <span>↗</span>
+      </a>
+
+      <div class="rotating-stamp-wrap" aria-hidden="true">
+        <svg class="stamp-ring-spin" viewBox="0 0 148 148">
+          <defs>
+            <path id="stampCirclePath" d="M 74, 74 m -55, 0 a 55,55 0 1,1 110,0 a 55,55 0 1,1 -110,0" />
+          </defs>
+          <text fill="#E37B54" font-size="9.5" font-weight="700" letter-spacing="3.2">
+            <textPath href="#stampCirclePath" startOffset="0%">EXPLORE • TRAVEL DEEPLY • LIVE DEEPLY •</textPath>
+          </text>
+        </svg>
+        <div class="stamp-center-text">Explore<br />slowly</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7) 04 / WHY TRUE WALK TRAVEL, TESTIMONIAL & DIRECT LAMP FORM -->
+  <section class="section-pad" id="whySection">
+    <div class="eyebrow-orange">04 / WHY TRUE WALK TRAVEL</div>
+    <h2 class="section-title-mixed">Made for the<br /><em>meaningful miles.</em></h2>
+
+    <div class="pillar-dark-card">
+      <div class="pillar-num-orange">01</div>
+      <h3 class="font-editorial" style="font-size: 34px; line-height: 1.08; margin-bottom: 14px;">
+        Local knowledge, global<br />standards.
+      </h3>
+      <p style="color: rgba(245, 242, 235, 0.82); font-size: 15px;">
+        Our people on the ground make the difference — bringing you closer to the real story of a place while handling every permit, route check, and stay seamlessly.
+      </p>
+    </div>
+
+    <div class="pillar-item">
+      <div class="pillar-row-head">
+        <span class="pillar-idx">02</span>
+        <h3>Personal, always</h3>
+      </div>
+      <p class="body-copy" style="margin-bottom: 0;">
+        No templates. Just a trip shaped around your pace and curiosity.
+      </p>
+    </div>
+
+    <div class="pillar-item">
+      <div class="pillar-row-head">
+        <span class="pillar-idx">03</span>
+        <h3>Thoughtful by nature</h3>
+      </div>
+      <p class="body-copy" style="margin-bottom: 0;">
+        Small stays, local hands, lighter footprints across every valley and coastline.
+      </p>
+    </div>
+
+    <div class="pillar-item">
+      <div class="pillar-row-head">
+        <span class="pillar-idx">04</span>
+        <h3>There when it matters</h3>
+      </div>
+      <p class="body-copy" style="margin-bottom: 0;">
+        From first call to final goodbye, our road captains have got your back.
+      </p>
+    </div>
+  </section>
+
+  <section class="testimonial-box">
+    <p class="quote-serif">
+      TRUE WALK TRAVEL didn't just show us Rajasthan. <em>They gave us a story to bring home.</em>
+    </p>
+    <div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-muted);">
+      — Rhea &amp; Arjun, Mumbai • The Golden Thread
+    </div>
+    <div style="color: var(--terracotta); font-size: 15px; margin-top: 8px;">★★★★★</div>
+  </section>
+
+  <section class="lamp-booking-band" id="bookingSection">
+    <!-- Row 1: Headings & description cleanly above the lamp with zero overlap -->
+    <div class="lamp-heading-group">
+      <div class="eyebrow-orange" style="margin-bottom: 8px;">YOUR NEXT CHAPTER</div>
+      <h2 class="font-editorial" style="font-size: clamp(2.4rem, 9.5vw, 3.6rem); line-height: 1.05; margin-bottom: 10px;">
+        Where will you <span style="font-style: italic; color: #E88A66;">go?</span>
+      </h2>
+      <p style="color: rgba(245, 242, 235, 0.78); font-size: 14px; max-width: 420px; margin: 0 auto;">
+        Pull the hanging lamp cord to illuminate the desk and share your route preferences.
+      </p>
+    </div>
+
+    <!-- Row 2: Dedicated pendant lamp, pull-cord & warm illumination cone -->
+    <div class="lamp-stage" id="lampStage">
+      <div class="lamp-fixture-group">
+        <div class="lamp-ceiling-stem"></div>
+        <div class="lamp-cap"></div>
+        <div class="lamp-shade"></div>
+        <div class="lamp-bulb-glow"></div>
+        <button type="button" class="pull-cord-btn" id="pullCordBtn" aria-label="Pull cord to light lamp and unlock form">
+          <span class="cord-line"></span>
+          <span class="cord-knob"></span>
+        </button>
+      </div>
+      <div class="lamp-status-hint" id="lampHint">PULL CORD TO LIGHT &amp; UNLOCK FORM +</div>
+      <div class="lamp-cone"></div>
+    </div>
+
+    <!-- Row 3: Booking drawer opens immediately below the lamp with zero extra gap -->
+    <div class="booking-drawer" id="bookingDrawer">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px;">
+        <div>
+          <div class="eyebrow-orange" style="margin-bottom: 4px;">DESK ILLUMINATED • READY TO PLAN</div>
+          <h3 class="font-editorial" style="font-size: 32px; line-height: 1.05;">Start Planning Your Journey</h3>
+        </div>
+        <button type="button" id="switchOffLampBtn" style="padding: 8px 14px; border-radius: 999px; border: 1px solid #D4CFC3; background: #EFECE4; font-size: 12px; font-weight: 600; cursor: pointer;">
+          Switch Off Lamp
+        </button>
+      </div>
+
+      <form id="journeyForm" action="https://formspree.io/f/xqpqvagz" method="POST">
+        <div class="form-group">
+          <label class="form-label" for="fullName">Your Full Name *</label>
+          <input class="form-control" id="fullName" name="fullName" type="text" placeholder="e.g., Aarav Sharma" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="phoneWhatsapp">Phone / WhatsApp *</label>
+          <input class="form-control" id="phoneWhatsapp" name="phoneWhatsapp" type="tel" placeholder="+91 98765 43210" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="routeMood">Preferred Route or Mood</label>
+          <select class="form-control" id="routeMood" name="routeMood">
+            <option value="Himalayan North - Cloud Atlas">Himalayan North — Cloud Atlas</option>
+            <option value="Royal Rajasthan - The Golden Thread">Royal Rajasthan — The Golden Thread</option>
+            <option value="Tropical South - Coastal Trails">Tropical South — Coastal Trails</option>
+            <option value="Beyond Borders - Eastern Escapes">Beyond Borders — Eastern Escapes</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="travelMonth">Preferred Travel Month</label>
+          <input class="form-control" id="travelMonth" name="travelMonth" type="text" placeholder="e.g., December 2026 / Spring" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="movesYou">Tell Us What Moves You</label>
+          <textarea class="form-control" id="movesYou" name="movesYou" rows="3" placeholder="Solo road expedition, couple getaway, high mountain passes, heritage stays..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-journey-btn">Send Journey Request ↗</button>
+        <div id="formStatus" style="margin-top: 12px; font-size: 14px; font-weight: 600; color: #12231C;"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Floating Direct Email Button -->
+  <a href="mailto:booking@truewalk.in" class="floating-email" aria-label="Email booking@truewalk.in">
+    <span style="color: var(--terracotta);">✉</span>
+    <span>Email us</span>
+  </a>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918929966660?text=Hello%20TRUE%20WALK%20TRAVEL%20PARTNER%2C%20I%20would%20like%20to%20plan%20a%20journey." target="_blank" rel="noopener" class="floating-wa">
+    <span>💬</span>
+    <span>Chat with us</span>
+  </a>
+
+  <script>
+    // =========================================================================
+    // CLIENT-EDITABLE TOUR PACKAGES (UPDATE TITLES, PRICES, DAYS & IMAGES)
+    // =========================================================================
+    const TOUR_PACKAGES = [
+      {
+        title: "Cloud Atlas",
+        category: "Adventure",
+        days: "07 nights / 08 days",
+        route: "Shimla • Manali • Kasol",
+        price: "₹26,999",
+        image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        title: "The Golden Thread",
+        category: "Luxury",
+        days: "05 nights / 06 days",
+        route: "Jodhpur • Jaisalmer • Udaipur",
+        price: "₹31,999",
+        image: "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        title: "Backwater Reverie",
+        category: "Honeymoon",
+        days: "06 nights / 07 days",
+        route: "Munnar • Alleppey • Kovalam",
+        price: "₹34,999",
+        image: "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        title: "Cultural and Wildlife",
+        category: "Cultural and Wildlife",
+        days: "06 nights / 07 days",
+        route: "Sikkim • Gangtok • Meghalaya",
+        price: "₹28,999",
+        image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    /**
+     * Render tour package cards for the selected category filter.
+     * @param {string} filter - Category name ('All', 'Luxury', 'Honeymoon', 'Adventure', 'Cultural and Wildlife')
+     */
+    function renderPackages(filter = "All") {
+      try {
+        const packagesGrid = document.getElementById("packagesGrid");
+        if (!packagesGrid) return;
+
+        const list = filter === "All"
+          ? TOUR_PACKAGES
+          : TOUR_PACKAGES.filter((item) => item.category === filter);
+
+        packagesGrid.innerHTML = list.map((pkg) => {
+          const fallback = `https://placehold.co/800x500/12231C/F5F2EB?text=${encodeURIComponent(pkg.title)}`;
+          const safeRouteAttr = `${pkg.route} - ${pkg.title}`.replace(/"/g, "&quot;");
+          return `
+            <article class="pkg-card" data-route-label="${safeRouteAttr}">
+              <div class="pkg-img-box">
+                <img src="${pkg.image}" alt="${pkg.title}" onerror="this.onerror=null;this.src='${fallback}';" />
+                <span class="pkg-badge">${pkg.category}</span>
+              </div>
+              <div class="pkg-body">
+                <div class="pkg-top">
+                  <h3 class="pkg-title">${pkg.title}</h3>
+                  <span style="font-size: 13px; color: #55625B;">${pkg.days}</span>
+                </div>
+                <div class="pkg-meta-row">
+                  <span>${pkg.route}</span>
+                  <span class="pkg-price">${pkg.price}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      } catch (err) {
+        console.error("Failed to render tour packages:", err);
+      }
+    }
+
+    /**
+     * Bind click handlers for package category filter buttons and card selection.
+     */
+    function initFilters() {
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderPackages(btn.dataset.filter);
+        });
+      });
+
+      const packagesGrid = document.getElementById("packagesGrid");
+      if (packagesGrid) {
+        packagesGrid.addEventListener("click", (e) => {
+          const card = e.target.closest(".pkg-card");
+          if (card && card.dataset.routeLabel) {
+            selectPackageAndOpenForm(card.dataset.routeLabel);
+          }
+        });
+      }
+    }
+
+    /**
+     * Animate typewriter tagline strictly after main headings begin fading in.
+     */
+    let typewriterTimer = null;
+    let typewriterDelayTimer = null;
+    let typewriterPlaying = false;
+    let typewriterPlayedOnce = false;
+    const TYPEWRITER_PHRASE = "every detail handled so you simply arrive.";
+
+    function playTypewriterLine(delayMs = 460) {
+      const textEl = document.getElementById("logisticsTypewriterText");
+      if (!textEl || typewriterPlaying) return;
+
+      typewriterPlaying = true;
+      typewriterPlayedOnce = true;
+      clearTimeout(typewriterDelayTimer);
+      clearInterval(typewriterTimer);
+      textEl.textContent = "";
+
+      typewriterDelayTimer = setTimeout(() => {
+        let idx = 0;
+        typewriterTimer = setInterval(() => {
+          idx += 1;
+          textEl.textContent = TYPEWRITER_PHRASE.slice(0, idx);
+          if (idx >= TYPEWRITER_PHRASE.length) {
+            clearInterval(typewriterTimer);
+            typewriterPlaying = false;
+          }
+        }, 32);
+      }, delayMs);
+    }
+
+    function resetSmokeTextReveal() {
+      const revealWrap = document.getElementById("logisticsRevealWrap");
+      const smokeVeilLayer = document.getElementById("smokeVeilLayer");
+      const textEl = document.getElementById("logisticsTypewriterText");
+
+      clearTimeout(typewriterDelayTimer);
+      clearInterval(typewriterTimer);
+      typewriterPlaying = false;
+      typewriterPlayedOnce = false;
+
+      if (textEl) textEl.textContent = "";
+      if (revealWrap) revealWrap.classList.remove("revealed");
+      if (smokeVeilLayer) {
+        smokeVeilLayer.classList.remove("dissipated");
+        smokeVeilLayer.classList.remove("blooming");
+      }
+      document.querySelectorAll(".logistics-reveal").forEach((el) => el.classList.remove("is-shown"));
+    }
+
+    /**
+     * Trigger soft smoke dissipation & smooth logistics text reveal AFTER plane climbs.
+     */
+    let revealActive = false;
+    function triggerSmokeTextReveal() {
+      if (revealActive) return;
+      revealActive = true;
+
+      const revealWrap = document.getElementById("logisticsRevealWrap");
+      const smokeVeilLayer = document.getElementById("smokeVeilLayer");
+
+      if (smokeVeilLayer) {
+        smokeVeilLayer.classList.remove("blooming");
+        smokeVeilLayer.classList.add("dissipated");
+      }
+      if (revealWrap) {
+        revealWrap.classList.add("revealed");
+      }
+      document.querySelectorAll(".logistics-reveal").forEach((el) => el.classList.add("is-shown"));
+
+      if (!typewriterPlayedOnce) {
+        playTypewriterLine(480);
+      }
+    }
+
+    /**
+     * Count up stats to target figures and reset when scrolled out of view
+     * so scrolling back replays the count-up animation cleanly.
+     */
+    let statsRafId = null;
+    let statsCompletedOnce = false;
+
+    function runStatsCountUp(force = false) {
+      if (statsCompletedOnce && !force) return;
+      statsCompletedOnce = true;
+      cancelAnimationFrame(statsRafId);
+
+      const statEls = document.querySelectorAll(".stat-num[data-target]");
+      const duration = 950;
+      const startTime = performance.now();
+
+      function step(now) {
+        const progress = Math.min(1, (now - startTime) / duration);
+        const eased = 1 - Math.pow(1 - progress, 3);
+
+        statEls.forEach((el) => {
+          const target = Number(el.dataset.target || 0);
+          const suffix = el.dataset.suffix || "";
+          const current = Math.round(target * eased);
+          el.textContent = `${current.toLocaleString("en-US")}${suffix}`;
+        });
+
+        if (progress < 1) {
+          statsRafId = requestAnimationFrame(step);
+        }
+      }
+
+      statsRafId = requestAnimationFrame(step);
+    }
+
+    function resetStatsGrid() {
+      statsCompletedOnce = false;
+      cancelAnimationFrame(statsRafId);
+      document.querySelectorAll(".stat-num[data-target]").forEach((el) => {
+        const suffix = el.dataset.suffix || "";
+        el.textContent = `0${suffix}`;
+      });
+    }
+
+    /**
+     * Drive pinned straight vertical plane climb, dense lingering wing-turbine contrail plumes,
+     * soft smoke-cloud text reveal, 3D spherical globe rotation/drag, and stats observer.
+     */
+    function initScrollAndGlobe() {
+      const scrollPlane = document.getElementById("scrollPlane");
+      const aerialScrollTrack = document.getElementById("aerialScrollTrack");
+      const aerialStickyStage = document.getElementById("aerialStickyStage");
+      const smokeVeilLayer = document.getElementById("smokeVeilLayer");
+      const leftTrail = document.getElementById("leftTurbineTrail");
+      const rightTrail = document.getElementById("rightTurbineTrail");
+      const leftCoreJet = document.getElementById("leftCoreJet");
+      const rightCoreJet = document.getElementById("rightCoreJet");
+      const progressFill = document.getElementById("heroProgressFill");
+
+      const globeWrapper = document.getElementById("globeWrapper");
+      const globeMapTrack = document.getElementById("globeMapTrack");
+
+      const leftPuffs = [
+        document.getElementById("leftPuff1"),
+        document.getElementById("leftPuff2"),
+        document.getElementById("leftPuff3"),
+        document.getElementById("leftPuff4"),
+        document.getElementById("leftPuff5"),
+        document.getElementById("leftPuff6"),
+        document.getElementById("leftPuff7"),
+        document.getElementById("leftPuff8")
+      ];
+      const rightPuffs = [
+        document.getElementById("rightPuff1"),
+        document.getElementById("rightPuff2"),
+        document.getElementById("rightPuff3"),
+        document.getElementById("rightPuff4"),
+        document.getElementById("rightPuff5"),
+        document.getElementById("rightPuff6"),
+        document.getElementById("rightPuff7"),
+        document.getElementById("rightPuff8")
+      ];
+
+      let dragOffsetPct = 0;
+      let isDragging = false;
+      let startX = 0;
+      let rafScheduled = false;
+
+      function updateScrollAnimations() {
+        rafScheduled = false;
+        const scrollY = window.scrollY || window.pageYOffset || 0;
+        const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const docRatio = Math.min(1, Math.max(0, scrollY / docHeight));
+
+        if (progressFill) {
+          progressFill.style.width = `${Math.round((24 + docRatio * 76) * 10) / 10}%`;
+        }
+
+        // 1. Pinned Aerial Flight Stage: ONLY plane, turbine trails & reveal animate (zero horizontal jitter)
+        if (aerialScrollTrack && aerialStickyStage && scrollPlane) {
+          const trackRect = aerialScrollTrack.getBoundingClientRect();
+          const stageH = aerialStickyStage.offsetHeight || 600;
+          const scrollableDist = Math.max(1, trackRect.height - stageH);
+          const stickyTop = 62;
+
+          const preEntryRatio = Math.min(1, Math.max(0, (window.innerHeight - trackRect.top) / (window.innerHeight - stickyTop)));
+          const pinnedProgress = Math.min(1, Math.max(0, (stickyTop - trackRect.top) / scrollableDist));
+
+          // Smooth vertical flight progress
+          const flightProgress = Math.min(1, Math.max(0, preEntryRatio * 0.14 + pinnedProgress * 0.86));
+
+          // Strictly vertical ascent (X = 0 always, zero side-to-side sway or layout jump)
+          const travelDistance = stageH * 0.58;
+          const liftY = 14 - flightProgress * travelDistance;
+          const scale = 0.94 + flightProgress * 0.12;
+          scrollPlane.style.transform = `translate3d(0px, ${liftY.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
+
+          // Dense lingering smoke & contrail plumes from both wing turbines
+          const trailActive = Math.min(1, Math.max(0, (flightProgress - 0.04) * 1.45));
+          const jetScaleY = 0.45 + trailActive * 1.95;
+
+          if (leftTrail) leftTrail.style.opacity = Math.min(1, 0.25 + trailActive * 0.85).toFixed(2);
+          if (rightTrail) rightTrail.style.opacity = Math.min(1, 0.25 + trailActive * 0.85).toFixed(2);
+
+          if (leftCoreJet) {
+            leftCoreJet.style.transform = `scaleY(${jetScaleY.toFixed(2)})`;
+            leftCoreJet.style.opacity = Math.min(0.95, 0.3 + trailActive * 0.7).toFixed(2);
+          }
+          if (rightCoreJet) {
+            rightCoreJet.style.transform = `scaleY(${jetScaleY.toFixed(2)})`;
+            rightCoreJet.style.opacity = Math.min(0.95, 0.3 + trailActive * 0.7).toFixed(2);
+          }
+
+          [leftPuffs, rightPuffs].forEach((group, sideIdx) => {
+            const driftDir = sideIdx === 0 ? -1 : 1;
+            group.forEach((puff, i) => {
+              if (!puff) return;
+              const spacing = 14 + trailActive * 34;
+              const downY = i * spacing;
+              const spreadX = driftDir * (i * 2.4 * (0.3 + trailActive));
+              const puffScale = 0.68 + i * 0.14 + trailActive * 0.55;
+              const puffOpacity = Math.max(0.14, Math.min(0.92, (0.28 + trailActive * 0.72) * (1 - i * 0.095)));
+              puff.style.transform = `translate3d(${spreadX.toFixed(1)}px, ${downY.toFixed(1)}px, 0) scale(${puffScale.toFixed(2)})`;
+              puff.style.opacity = puffOpacity.toFixed(2);
+            });
+          });
+
+          // Text reveal choreography: strictly hidden before plane climbs & smoke spreads
+          if (pinnedProgress >= 0.42 || trackRect.top < -scrollableDist * 0.4) {
+            triggerSmokeTextReveal();
+          } else if (pinnedProgress >= 0.20) {
+            if (smokeVeilLayer && !revealActive) {
+              smokeVeilLayer.classList.add("blooming");
+            }
+          } else if (pinnedProgress < 0.10 && preEntryRatio < 0.85) {
+            if (revealActive || (smokeVeilLayer && smokeVeilLayer.classList.contains("blooming"))) {
+              revealActive = false;
+              resetSmokeTextReveal();
+            }
+          }
+        }
+
+        // 2. Realistic 3D spherical globe rotation (seamless 0% -> 50% loop on track)
+        if (globeMapTrack && globeWrapper) {
+          const rect = globeWrapper.getBoundingClientRect();
+          const vh = window.innerHeight || 800;
+          const viewProgress = (vh * 0.55 - (rect.top + rect.height * 0.5)) / vh;
+          const scrollShiftPct = viewProgress * 12;
+          let combinedPct = (scrollShiftPct + dragOffsetPct) % 50;
+          if (combinedPct < 0) combinedPct += 50;
+          globeMapTrack.style.transform = `translate3d(${-combinedPct.toFixed(3)}%, 0, 0)`;
+        }
+      }
+
+      function scheduleScrollUpdate() {
+        if (!rafScheduled) {
+          rafScheduled = true;
+          requestAnimationFrame(updateScrollAnimations);
+        }
+      }
+
+      // IntersectionObserver for globe pulse & stats grid count-up/reset
+      if ("IntersectionObserver" in window) {
+        if (globeWrapper) {
+          const globeObs = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              globeWrapper.classList.toggle("in-view", entry.isIntersecting);
+            });
+          }, { threshold: 0.15 });
+          globeObs.observe(globeWrapper);
+        }
+
+        const statsEl = document.getElementById("statsGrid");
+        if (statsEl) {
+          let leftViewOnce = false;
+          const statsObs = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                runStatsCountUp(leftViewOnce);
+              } else if (entry.boundingClientRect.top > 0 || entry.boundingClientRect.bottom < 0) {
+                leftViewOnce = true;
+                resetStatsGrid();
+              }
+            });
+          }, { threshold: 0.12 });
+          statsObs.observe(statsEl);
+        }
+      } else {
+        triggerSmokeTextReveal();
+      }
+
+      window.addEventListener("scroll", scheduleScrollUpdate, { passive: true });
+      window.addEventListener("resize", scheduleScrollUpdate, { passive: true });
+      updateScrollAnimations();
+
+      // Pointer drag rotation for the 3D globe
+      if (globeWrapper) {
+        globeWrapper.addEventListener("pointerdown", (e) => {
+          isDragging = true;
+          startX = e.clientX;
+        });
+        window.addEventListener("pointermove", (e) => {
+          if (!isDragging) return;
+          const dx = e.clientX - startX;
+          dragOffsetPct -= dx * 0.09;
+          startX = e.clientX;
+          scheduleScrollUpdate();
+        });
+        window.addEventListener("pointerup", () => {
+          isDragging = false;
+        });
+        window.addEventListener("pointercancel", () => {
+          isDragging = false;
+        });
+      }
+    }
+
+    /**
+     * Illuminate light cone directly under the lamp and open the booking form
+     * immediately beneath it without overlapping text or extra gap.
+     * @param {boolean} isOn - Whether the lamp is switched on
+     */
+    function setLampState(isOn) {
+      const lampStage = document.getElementById("lampStage");
+      const lampBand = document.getElementById("bookingSection");
+      const pullCordBtn = document.getElementById("pullCordBtn");
+      const lampHint = document.getElementById("lampHint");
+      const bookingDrawer = document.getElementById("bookingDrawer");
+
+      if (!lampStage || !pullCordBtn || !bookingDrawer) return;
+
+      lampStage.classList.toggle("lamp-on", isOn);
+      if (lampBand) lampBand.classList.toggle("desk-lit", isOn);
+      pullCordBtn.classList.toggle("pulled", isOn);
+      bookingDrawer.classList.toggle("open", isOn);
+
+      if (lampHint) {
+        lampHint.textContent = isOn
+          ? "PULL CORD AGAIN TO SWITCH OFF"
+          : "PULL CORD TO LIGHT & UNLOCK FORM +";
+      }
+    }
+
+    /**
+     * Pre-select a tour package route, turn on the lamp, and scroll to the form.
+     * @param {string} routeLabel - Route and package name
+     */
+    function selectPackageAndOpenForm(routeLabel) {
+      const routeSelect = document.getElementById("routeMood");
+      if (routeSelect) {
+        const exists = Array.from(routeSelect.options).some((o) => o.value === routeLabel);
+        if (!exists) {
+          const opt = document.createElement("option");
+          opt.value = routeLabel;
+          opt.textContent = routeLabel;
+          routeSelect.appendChild(opt);
+        }
+        routeSelect.value = routeLabel;
+      }
+      setLampState(true);
+      const section = document.getElementById("bookingSection");
+      if (section) section.scrollIntoView({ behavior: "smooth" });
+    }
+
+    /**
+     * Bind buttons, navigation drawer, pull-cord toggle, and booking form.
+     */
+    function initInteractions() {
+      const pullCordBtn = document.getElementById("pullCordBtn");
+      const switchOffLampBtn = document.getElementById("switchOffLampBtn");
+      const heroPlanBtn = document.getElementById("heroPlanBtn");
+      const menuJumpBtn = document.getElementById("menuJumpBtn");
+      const closeDrawerBtn = document.getElementById("closeDrawerBtn");
+      const navDrawer = document.getElementById("navDrawer");
+      const watchFilmBtn = document.getElementById("watchFilmBtn");
+      const journeyForm = document.getElementById("journeyForm");
+
+      function toggleDrawer(open) {
+        if (!navDrawer) return;
+        navDrawer.classList.toggle("open", open);
+        navDrawer.setAttribute("aria-hidden", String(!open));
+      }
+
+      if (menuJumpBtn) {
+        menuJumpBtn.addEventListener("click", () => toggleDrawer(true));
+      }
+      if (closeDrawerBtn) {
+        closeDrawerBtn.addEventListener("click", () => toggleDrawer(false));
+      }
+      if (navDrawer) {
+        navDrawer.addEventListener("click", (e) => {
+          if (e.target === navDrawer) toggleDrawer(false);
+        });
+        navDrawer.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => toggleDrawer(false));
+        });
+      }
+
+      if (pullCordBtn) {
+        pullCordBtn.addEventListener("click", () => {
+          const drawer = document.getElementById("bookingDrawer");
+          setLampState(!(drawer && drawer.classList.contains("open")));
+        });
+      }
+
+      if (switchOffLampBtn) {
+        switchOffLampBtn.addEventListener("click", () => setLampState(false));
+      }
+
+      if (heroPlanBtn) {
+        heroPlanBtn.addEventListener("click", () => {
+          setLampState(true);
+          const section = document.getElementById("bookingSection");
+          if (section) section.scrollIntoView({ behavior: "smooth" });
+        });
+      }
+
+      if (watchFilmBtn) {
+        watchFilmBtn.addEventListener("click", () => {
+          const track = document.getElementById("aerialScrollTrack");
+          const stage = document.getElementById("aerialStickyStage");
+          if (track && stage) {
+            const trackTop = track.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0);
+            const scrollableDist = Math.max(0, track.offsetHeight - stage.offsetHeight);
+            const targetY = trackTop - 62 + scrollableDist * 0.46;
+            window.scrollTo({ top: targetY, behavior: "smooth" });
+          }
+        });
+      }
+
+      if (journeyForm) {
+        journeyForm.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const nameInput = document.getElementById("fullName");
+          const phoneInput = document.getElementById("phoneWhatsapp");
+          const statusEl = document.getElementById("formStatus");
+          const submitBtn = journeyForm.querySelector('button[type="submit"]');
+          const name = nameInput ? nameInput.value.trim() : "";
+          const phone = phoneInput ? phoneInput.value.trim() : "";
+
+          if (!name || !phone) {
+            if (statusEl) statusEl.textContent = "Please fill in your name and phone/WhatsApp number.";
+            return;
+          }
+
+          const originalBtnText = submitBtn ? submitBtn.textContent : "";
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Sending...";
+          }
+          if (statusEl) {
+            statusEl.textContent = "";
+          }
+
+          try {
+            const response = await fetch("https://formspree.io/f/xqpqvagz", {
+              method: "POST",
+              body: new FormData(journeyForm),
+              headers: {
+                "Accept": "application/json"
+              }
+            });
+
+            if (response.ok) {
+              if (statusEl) {
+                statusEl.textContent = `Thank you, ${name}! Your TRUE WALK TRAVEL PARTNER journey request has been sent.`;
+              }
+              journeyForm.reset();
+            } else {
+              let errorMsg = "Something went wrong while sending your request. Please try again.";
+              try {
+                const data = await response.json();
+                if (data && Array.isArray(data.errors) && data.errors.length > 0) {
+                  errorMsg = data.errors.map((err) => err.message).join(", ");
+                }
+              } catch (_) {
+                // Keep default error message
+              }
+              if (statusEl) statusEl.textContent = errorMsg;
+            }
+          } catch (err) {
+            if (statusEl) {
+              statusEl.textContent = "Network error while sending your request. Please check your connection and try again.";
+            }
+          } finally {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalBtnText;
+            }
+          }
+        });
+      }
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderPackages("All");
+      initFilters();
+      initScrollAndGlobe();
+      initInteractions();
+    });
+  </script>
+</body>
+</html>
