@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp 'ai_studio_code (10).html' dist/index.html"
+  publish = "dist"
