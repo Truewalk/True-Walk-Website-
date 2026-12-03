@@ -1,3 +1,3 @@
 [build]
-  command = "mkdir -p dist && cp 'true-walk-travel-full.html' dist/index.html"
-  publish = "dist" && cp 'sitemap.xml' dist/"
+command = "mkdir -p dist && cp 'true-walk-travel-full.html' dist/index.html && cp 'sitemap.xml' dist/"
+publish = "dist"
